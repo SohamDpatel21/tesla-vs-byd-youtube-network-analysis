@@ -1,0 +1,2 @@
+# config.py — DO NOT SHARE THIS FILE
+API_KEY = "YOUR_API_KEY"

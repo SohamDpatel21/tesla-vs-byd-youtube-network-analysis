@@ -1,0 +1,16 @@
+# Real user data — never publish
+teslaBYDDataDump.json
+*.json
+*.csv
+
+# Network graph files (contain real usernames)
+*.graphml
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# OS
+.DS_Store

@@ -1,0 +1,13 @@
+pandas
+numpy
+networkx
+python-louvain
+nltk
+scikit-learn
+vaderSentiment
+transformers
+matplotlib
+seaborn
+plotly
+pyLDAvis
+wordcloud
