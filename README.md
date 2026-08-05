@@ -100,4 +100,3 @@ I'm moving toward analytics and data roles, and I wanted a project that shows I 
 
 ---
 
-*This was originally a postgraduate team project (RMIT COSC2671). I led the project and built the data collection, network analysis, and NLP pipeline. Published with my teammates' permission.*
